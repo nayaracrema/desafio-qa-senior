@@ -1,5 +1,8 @@
 # 🛡️ Desafio Técnico — Automação de Testes Sênior (QA)
 
+
+teste nexdom
+
 Repositório desenvolvido para o desafio técnico de automação de testes, contemplando validações de **API REST**, **UI Web**, **Performance** e **CI/CD**.
 
 O projeto foi estruturado com foco em boas práticas de engenharia de qualidade, separação de responsabilidades, legibilidade, manutenção, estabilidade dos testes e geração de evidências para análise técnica.
